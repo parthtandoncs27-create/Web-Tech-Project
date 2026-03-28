@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Preview</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h2>Resume Preview</h2>
+
+<p><b>Name:</b> {{ resume.full_name }}</p>
+<p><b>Phone:</b> {{ resume.phone }}</p>
+<p><b>Email:</b> {{ resume.email }}</p>
+<p><b>Education:</b> {{ resume.education }}</p>
+<p><b>Skills:</b> {{ resume.skills }}</p>
+<p><b>Experience:</b> {{ resume.experience }}</p>
+<p><b>Certifications:</b> {{ resume.certifications }}</p>
+<p><b>Internships:</b> {{ resume.internships }}</p>
+<p><b>Projects:</b> {{ resume.projects }}</p>
+
+<br>
+
+<a href="/dashboard">
+    <button>Back</button>
+</a>
+
+</div>
+
+</body>
+</html>
